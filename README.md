@@ -21,7 +21,7 @@
 - 📱 Co-developed a Flutter application published on Google Play with a **4.8+ rating**
 - 📄 Author of a peer-reviewed machine translation study accepted at **ISADES 2026**
 - 🤝 Open to collaborating on **AI, computer vision, robotics and open-source projects**
-- 📫 Reach me at **[bilikciitalha@gmail.com](mailto:bilikciitalha@gmail.com)**
+- 📫 Reach me at **[bilikciitalha@gmail.com](mailto:bilikcitalha@gmail.com)**
 
 ---
 
